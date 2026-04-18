@@ -15,39 +15,4 @@ Built on Next.js and styled with a beautiful Material You inspired aesthetic, th
 
 ---
 
-## 🚀 Getting Started Locally
 
-### 1. Installation
-Clone this repository and install the Node.js packages:
-```bash
-git clone https://github.com/YourUsername/course-time-calculator.git
-cd course-time-calculator
-npm install
-```
-
-### 2. Configure Google Data API
-Because this tool operates completely on a Next.js server-side framework, you need a Google API key. *Your users will never see this key or be asked to provide one.*
-1. Go to the [Google Cloud Console](https://console.cloud.google.com/apis/library/youtube.googleapis.com).
-2. Create a project and enable **YouTube Data API v3**.
-3. Generate an API Key under Credentials.
-4. In the root of your project directory, create a `.env.local` file.
-5. Paste your key inside as follows:
-```env
-YOUTUBE_API_KEY="YOUR_API_KEY_HERE"
-```
-
-### 3. Launch Development Server
-```bash
-npm run dev
-```
-Navigate to `http://localhost:3000` to dive right into your dashboard!
-
----
-
-## 🌐 Deployment (e.g., Vercel)
-This tool is built optimally to host beautifully on any standard Next.js-compatible CDN like Vercel. 
-1. Link your GitHub repository onto Vercel.
-2. In the Project Settings > **Environment Variables** tab, add your `YOUTUBE_API_KEY`.
-3. Hit Deploy! It executes smoothly with zero configuration necessary.
-
-*Note on Quotas: A standard free Google API key grants 10,000 requests per day, giving you easily enough free power for thousands of complex math derivations daily!*
