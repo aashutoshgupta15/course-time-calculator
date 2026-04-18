@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⏱️ Course Time Calculator
 
-## Getting Started
+Welcome to the **Course Time Calculator**, the ultimate companion for students and professionals looking to track, predict, and accurately schedule their learning journeys through YouTube educational playlists.
 
-First, run the development server:
+Built on Next.js and styled with a beautiful Material You inspired aesthetic, this calculator does far more than simple math—it is a complete productivity dashboard.
 
+## ✨ Features
+
+- **Mega Course Combiner**: Working through a bootcamp mapped across 4 different playlists? Paste them all! The app combines up to dozens of playlists into an aggregated master plan.
+- **Custom Working Days**: Predict exactly when you'll finish by telling the app what days of the week you study (e.g. only Mon/Wed/Fri).
+- **Speed Profile Breakdown**: See real-time calculations scaling across speeds of `1.25x`, `1.5x`, `1.75x`, and `2.0x`.
+- **Pomodoro Buffer Calculation**: Automatically inject break/notetaking buffers (e.g. 10m buffer per hour watched) to predict realistic finish times.
+- **Progress Tracking Analytics**: Creates dynamic checklists that save seamlessly to your browser's local sandbox memory (`localStorage`), giving you a visual Global Analytics dashboard!
+- **Calendar Integrations**: Dynamically downloads a fully formed `.ics` tracking event mapped exactly to your start/finish dates!
+
+---
+
+## 🚀 Getting Started Locally
+
+### 1. Installation
+Clone this repository and install the Node.js packages:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/YourUsername/course-time-calculator.git
+cd course-time-calculator
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Configure Google Data API
+Because this tool operates completely on a Next.js server-side framework, you need a Google API key. *Your users will never see this key or be asked to provide one.*
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/apis/library/youtube.googleapis.com).
+2. Create a project and enable **YouTube Data API v3**.
+3. Generate an API Key under Credentials.
+4. In the root of your project directory, create a `.env.local` file.
+5. Paste your key inside as follows:
+```env
+YOUTUBE_API_KEY="YOUR_API_KEY_HERE"
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Launch Development Server
+```bash
+npm run dev
+```
+Navigate to `http://localhost:3000` to dive right into your dashboard!
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🌐 Deployment (e.g., Vercel)
+This tool is built optimally to host beautifully on any standard Next.js-compatible CDN like Vercel. 
+1. Link your GitHub repository onto Vercel.
+2. In the Project Settings > **Environment Variables** tab, add your `YOUTUBE_API_KEY`.
+3. Hit Deploy! It executes smoothly with zero configuration necessary.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Note on Quotas: A standard free Google API key grants 10,000 requests per day, giving you easily enough free power for thousands of complex math derivations daily!*
